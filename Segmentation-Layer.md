@@ -1,5 +1,5 @@
 # Overview
-The segmentation layer plugin takes in 2D segmentation data from a camera and projects it onto a ROS costmap. By doing this, the layer can provide data to the navigation stack that a laser-based system normally wouldn't be able to provide. For example, a robot could detect grass as an obstacle fairly easily (see demo here).
+The segmentation layer plugin takes in 2D segmentation data from a camera and projects it onto a ROS costmap. By doing this, the layer can provide data to the navigation stack that a laser-based system normally wouldn't be able to provide. For example, a robot could detect grass as an obstacle fairly easily.
 
 
 # Usage
