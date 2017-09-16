@@ -3,4 +3,4 @@ This project provides layers to integrate neural network information into costma
 
 # Demoes
 
-Click here for more information on this project (which we call project chameleon).
+Click [[here|Project Chameleon]] for more information on this project (which we call project chameleon).
